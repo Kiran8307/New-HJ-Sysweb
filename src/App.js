@@ -10,6 +10,7 @@ import Main from "./pages/Main";
 const AboutUs = React.lazy(() => import("./pages/AboutUs"));
 const ContactUs = React.lazy(() => import("./pages/ContactUs"));
 const AuditPage = React.lazy(() => import("./pages/Audit"));
+const BoostBusinessRoas = React.lazy(() => import("./pages/BoostBusinessRoas"));
 const IndustriesPage = React.lazy(() => import("./pages/Industries"));
 const CareerPage = React.lazy(() => import("./pages/Career"));
 const PortfolioPage = React.lazy(() => import("./pages/Portfolio"));
@@ -61,6 +62,7 @@ export default function App() {
             <Route path="/about-us" element={<AboutUs />} />
             <Route path="/contact-us" element={<ContactUs />} />
             <Route path="/audit" element={<AuditPage />} />
+            <Route path="/boost-business-roas" element={<BoostBusinessRoas />} />
             <Route path="/industries-we-serve" element={<IndustriesPage />} />
             <Route path="/industries-we-serve/:industryId" element={<IndustriesInner />} />
             <Route path="/career" element={<CareerPage />} />
@@ -85,4 +87,4 @@ export default function App() {
       </RootLayout>
     </>
   );
-}
+}

@@ -1,0 +1,172 @@
+{
+  "seo": {
+    "title": "Boost Business ROAS | HJ Sysweb",
+    "description": "From high-performing websites to SEO, Google Ads and e-commerce marketing, we help ambitious Indian businesses turn digital opportunities into real enquiries and sales.",
+    "canonical": "/boost-business-roas",
+    "ogImage": "/hj-favicon.svg"
+  },
+  "breadcrumb": {
+    "title": "Boost Business ROAS",
+    "crumbs": [
+      { "label": "Home", "href": "/" },
+      { "label": "Boost Business ROAS" }
+    ],
+    "bgImage": "/Breadcrum/two-owl.png"
+  },
+  "hangingBoard": {
+    "text": "Boost Business ROAS with data-driven campaigns, conversion-ready landing pages, and transparent tracking that turns every ad dollar into measurable growth.",
+    "typingSpeed": 25
+  },
+  "heroSection": {
+    "subtitle": "WEBSITE DEVELOPMENT · DIGITAL MARKETING · E-COMMERCE",
+    "title": "Build a Stronger Online Presence. Grow Your Business.",
+    "description": "From high-performing websites to SEO, Google Ads and e-commerce marketing, we help ambitious Indian businesses turn digital opportunities into real enquiries and sales.",
+    "primaryBtn": {
+      "label": "Get a Free Consultation →",
+      "href": "/contact-us"
+    },
+    "secondaryBtn": {
+      "label": "Explore Our Services",
+      "href": "/services"
+    },
+    "image": {
+      "src": "/audit/free-seo-audit.webp",
+      "alt": "Strategy meets execution"
+    }
+  },
+  "servicesSection": {
+    "subtitle": "OUR SERVICES",
+    "title": "Everything your business needs to build, reach and convert.",
+    "description": "Choose a focused service or bring your website and marketing priorities together under one plan.",
+    "cards": [
+      {
+        "icon": "code",
+        "title": "Website Development",
+        "description": "Professional business websites built for usability, speed and conversions."
+      },
+      {
+        "icon": "layers",
+        "title": "WordPress Development",
+        "description": "Custom WordPress websites, redesigns and maintenance for evolving businesses."
+      },
+      {
+        "icon": "shopping",
+        "title": "Shopify Development",
+        "description": "Shopify storefront setup, redesign, migrations and ongoing improvements."
+      },
+      {
+        "icon": "trending",
+        "title": "Google Ads Management",
+        "description": "Search and shopping campaigns supported by conversion tracking and optimization."
+      },
+      {
+        "icon": "search",
+        "title": "SEO Services",
+        "description": "Technical, on-page and content SEO to improve visibility in relevant searches."
+      },
+      {
+        "icon": "bullseye",
+        "title": "E-commerce & Digital Marketing",
+        "description": "Coordinated marketing plans to reach customers and grow online sales."
+      }
+    ]
+  },
+  "planSection": {
+    "image": {
+      "src": "/about-page/about-us-section.webp",
+      "alt": "A practical plan for your next stage of growth"
+    },
+    "subtitle": "A PARTNER FOR GROWTH",
+    "title": "A practical plan for your next stage of growth",
+    "description": "Need a new website, more quality leads or better online sales? Start with a conversation about what your business needs.",
+    "bullets": [
+      "One partner for website + marketing",
+      "Business-focused recommendations",
+      "Transparent deliverables and next steps"
+    ],
+    "button": {
+      "label": "Let's Discuss Your Project →",
+      "href": "/contact-us"
+    }
+  },
+  "processSection": {
+    "subtitle": "HOW WE WORK",
+    "title": "A clear process, from brief to execution.",
+    "description": "No complicated pitch. Start with the requirements and we'll discuss the best way forward.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Tell us your business goals",
+        "description": "We learn about your business, audience and the challenges you want to solve."
+      },
+      {
+        "number": "02",
+        "title": "Get a tailored plan and scope",
+        "description": "We explain our recommended work, deliverables and next steps."
+      },
+      {
+        "number": "03",
+        "title": "Launch, measure and improve",
+        "description": "We execute agreed priorities and review meaningful business outcomes."
+      }
+    ]
+  },
+  "contactSection": {
+    "subtitle": "START A CONVERSATION",
+    "title": "Ready to discuss what comes next for your business?",
+    "description": "Websites, marketing and e-commerce growth — planned around your business goals. Share a few details and the team can review your requirements.",
+    "phoneLabel": "Call Our Team:",
+    "phone": "+91 90235 01339",
+    "emailLabel": "Email:",
+    "email": "marketing@hjsysweb.com",
+    "disclaimer": "No promises of guaranteed ranking, leads or revenue. The right strategy depends on your goals and market.",
+    "formTitle": "Tell us about your business",
+    "formSubtitle": "Share your requirements and our team can discuss the right next steps.",
+    "submitLabel": "Get a Free Consultation →",
+    "consentNote": "By submitting, you agree that HJ Sysweb may contact you about your inquiry.",
+    "services": [
+      "Website Development",
+      "WordPress Development",
+      "Shopify Development",
+      "SEO",
+      "Google Ads",
+      "E-commerce Marketing",
+      "Multiple Services / Not Sure"
+    ],
+    "budgets": [
+      "Under ₹25,000",
+      "₹25,000–₹75,000",
+      "₹75,000–₹2,00,000",
+      "₹2,00,000+",
+      "Not sure yet"
+    ],
+    "timelines": [
+      "As soon as possible",
+      "Within 1 month",
+      "Within 3 months",
+      "Just exploring"
+    ]
+  },
+  "faqSection": {
+    "subtitle": "FREQUENT QUESTIONS",
+    "title": "Questions before getting started?",
+    "items": [
+      {
+        "question": "Can you help with both website development and marketing?",
+        "answer": "Yes. We can discuss website development, SEO, Google Ads and e-commerce marketing together or separately, depending on your requirements."
+      },
+      {
+        "question": "Do you work with existing business websites?",
+        "answer": "Yes. Share your current website and the areas you would like to improve, whether that is design, performance, search visibility or advertising."
+      },
+      {
+        "question": "How do you determine project pricing?",
+        "answer": "Pricing depends on scope, complexity, required integrations and ongoing management needs. We discuss the requirements before presenting a proposal."
+      },
+      {
+        "question": "What happens after I submit the form?",
+        "answer": "Once the production form is connected, the team will review the inquiry and follow up to discuss project fit and next steps. Response times should be communicated only after the team confirms its service-level commitment."
+      }
+    ]
+  }
+}
