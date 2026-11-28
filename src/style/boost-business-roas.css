@@ -79,6 +79,10 @@
 }
 
 @media (max-width: 768px) {
+  .bgs-container {
+    max-width: 100%;
+  }
+
   .bgs-bulb-decor,
   .bgs-spark-decor,
   .bgs-vector-decor {
