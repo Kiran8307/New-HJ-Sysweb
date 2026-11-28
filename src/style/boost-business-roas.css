@@ -83,6 +83,12 @@
     max-width: 100%;
   }
 
+  .bgs-subtitle {
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    text-align: center;
+  }
+
   .bgs-bulb-decor,
   .bgs-spark-decor,
   .bgs-vector-decor {
@@ -118,9 +124,7 @@
 }
 
 .bgs-subtitle {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
+  display: inline-block;
   font-family: var(--ff-ui, "Titillium Web", sans-serif);
   font-size: 13px;
   font-weight: 700;
@@ -128,14 +132,18 @@
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.82);
   margin-bottom: 14px;
+  line-height: 1.4;
 }
 
 .bgs-subtitle-dot {
+  display: inline-block;
+  vertical-align: middle;
   width: 8px;
   height: 8px;
   border-radius: 50%;
   background: var(--color-primary, #fcc10f);
-  flex-shrink: 0;
+  margin-right: 8px;
+  margin-bottom: 2px;
 }
 
 .bgs-hero-left .h2 {
@@ -685,6 +693,18 @@
   font-size: 15px;
   line-height: 1.65;
   color: rgba(255, 255, 255, 0.82);
+}
+
+@media (max-width: 768px) {
+  .bgs-hero,
+  .bgs-services,
+  .bgs-plan,
+  .bgs-process,
+  .bgs-contact,
+  .bgs-faq-section {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
 }
 
 @media (max-width: 960px) {
