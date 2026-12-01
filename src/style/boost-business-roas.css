@@ -434,7 +434,7 @@
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
   gap: clamp(28px, 4vw, 56px);
-  align-items: start;
+  align-items: center;
 }
 
 .bgs-contact-left {
@@ -522,13 +522,17 @@
 }
 
 .bgs-form .ant-form-item {
-  margin-bottom: 14px;
+  margin-bottom: 18px;
 }
 
 .bgs-form .ant-form-item-label > label {
   color: rgba(255, 255, 255, 0.88) !important;
   font-size: 13px;
   font-weight: 600;
+}
+
+.bgs-form .ant-select {
+  height: 42px !important;
 }
 
 .bgs-form .ant-input,
@@ -538,10 +542,12 @@
   border-radius: 8px !important;
   color: #fff !important;
   min-height: 42px;
+  height: 42px !important;
   box-shadow: none !important;
 }
 
 .bgs-form textarea.ant-input {
+  height: auto !important;
   min-height: 92px;
   padding-top: 10px;
 }
@@ -567,6 +573,7 @@
 .bgs-form .ant-form-item-explain-error {
   color: #ff9aa2;
   font-size: 12px;
+  margin-top: 4px;
 }
 
 .bgs-form-consent {
@@ -580,6 +587,7 @@
 .bgs-form-submit {
   width: 100%;
   justify-content: center;
+  margin-top: 6px;
 }
 
 .bgs-form-msg {

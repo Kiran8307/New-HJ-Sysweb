@@ -252,11 +252,8 @@ export default function BoostBusinessRoas() {
 
                   <Form.Item
                     name="email"
-                    label="Email Address *"
-                    rules={[
-                      { required: true, message: "Please enter your email address" },
-                      { type: "email", message: "Enter a valid email" },
-                    ]}
+                    label="Email Address"
+                    rules={[{ type: "email", message: "Enter a valid email" }]}
                   >
                     <Input placeholder="name@company.com" type="email" />
                   </Form.Item>
@@ -266,9 +263,16 @@ export default function BoostBusinessRoas() {
                   <Form.Item
                     name="phone"
                     label="Phone number *"
-                    rules={[{ required: true, message: "Please enter your phone number" }]}
+                    normalize={(value) => (value ? value.replace(/\D/g, "").slice(0, 10) : value)}
+                    rules={[
+                      { required: true, message: "Please enter your phone number" },
+                      {
+                        pattern: /^\d{10}$/,
+                        message: "Enter a valid 10-digit phone number",
+                      },
+                    ]}
                   >
-                    <Input placeholder="+91 XXXXX XXXXX" />
+                    <Input placeholder="XXXXX XXXXX" maxLength={10} inputMode="numeric" />
                   </Form.Item>
 
                   <Form.Item name="website" label="Website (optional)">
