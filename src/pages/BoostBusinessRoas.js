@@ -232,7 +232,6 @@ export default function BoostBusinessRoas() {
               viewport={{ once: true, amount: 0.2 }}
             >
               <h3 className="bgs-form-title">{contactSection.formTitle}</h3>
-              <p className="bgs-form-subtitle">{contactSection.formSubtitle}</p>
 
               <Form
                 form={form}
