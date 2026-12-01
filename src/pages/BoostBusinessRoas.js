@@ -12,8 +12,6 @@ import {
   FaCircleCheck,
 } from "react-icons/fa6";
 import Seo from "../components/Seo";
-import BreadcrumbHero from "../components/BreadcrumbHero";
-import HangingBoard from "../components/BreadCrumb/HangingBoard";
 import pageData from "../data/boostBusinessRoas.json";
 import "./../style/boost-business-roas.css";
 
@@ -32,8 +30,6 @@ const ICON_MAP = {
 export default function BoostBusinessRoas() {
   const {
     seo,
-    breadcrumb,
-    hangingBoard,
     heroSection,
     servicesSection,
     planSection,
@@ -103,17 +99,6 @@ export default function BoostBusinessRoas() {
         description={seo.description}
         canonical={seo.canonical}
         ogImage={seo.ogImage}
-      />
-
-      <BreadcrumbHero
-        title={breadcrumb.title}
-        crumbs={breadcrumb.crumbs}
-        bgImage={breadcrumb.bgImage}
-      />
-
-      <HangingBoard
-        text={hangingBoard.text}
-        typingSpeed={hangingBoard.typingSpeed}
       />
 
       <section className="bgs-hero mt">

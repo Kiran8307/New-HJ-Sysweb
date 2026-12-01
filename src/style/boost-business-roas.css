@@ -106,7 +106,7 @@
 
 .bgs-hero {
   position: relative;
-  padding: clamp(30px, 3.8vw, 52px) 20px;
+  padding: clamp(76px, 8vw, 110px) 20px clamp(30px, 3.8vw, 52px);
 }
 
 .bgs-hero-grid {
@@ -705,6 +705,10 @@
   .bgs-faq-section {
     padding-top: 20px;
     padding-bottom: 20px;
+  }
+
+  .bgs-hero {
+    padding-top: 76px;
   }
 }
 
