@@ -76,7 +76,7 @@ export default function BoostBusinessRoas() {
       let data = {};
       try {
         data = await res.json();
-      } catch {}
+      } catch { }
 
       if (res.ok) {
         setMsg(data?.message || "Thanks! We'll be in touch shortly.");
@@ -149,104 +149,6 @@ export default function BoostBusinessRoas() {
                 alt={heroSection.image.alt}
                 className="bgs-hero-img"
               />
-            </motion.div>
-          </div>
-        </div>
-      </section>
-
-      <section className="bgs-services mt">
-        <img
-          src="/sprak-service.gif"
-          alt=""
-          className="bgs-spark-decor"
-          aria-hidden="true"
-        />
-
-        <div className="bgs-container">
-          <motion.div
-            className="bgs-section-head"
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true, amount: 0.2 }}
-          >
-            <div className="bgs-subtitle">
-              <span>{servicesSection.subtitle}</span>
-            </div>
-            <h2 className="h2">{servicesSection.title}</h2>
-            <p className="p">{servicesSection.description}</p>
-          </motion.div>
-
-          <div className="bgs-cards-grid">
-            {servicesSection.cards.map((card, idx) => (
-              <motion.div
-                className="bgs-service-card"
-                key={idx}
-                initial={{ opacity: 0, y: prefersReduced ? 0 : 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.45, delay: prefersReduced ? 0 : idx * 0.06 }}
-                viewport={{ once: true, amount: 0.15 }}
-              >
-                <div className="bgs-card-icon">{ICON_MAP[card.icon] || <FaCode />}</div>
-                <h3 className="bgs-card-title">{card.title}</h3>
-                <p className="bgs-card-desc">{card.description}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="bgs-plan mt">
-        <img
-          src="/boost-business-roas/star-spark.png"
-          alt=""
-          className="bgs-bulb-decor"
-          aria-hidden="true"
-        />
-
-        <div className="bgs-container">
-          <div className="bgs-plan-grid">
-            <motion.div
-              className="bgs-plan-left"
-              variants={fadeUp}
-              initial="hidden"
-              whileInView="show"
-              viewport={{ once: true, amount: 0.2 }}
-            >
-              <img
-                src={planSection.image.src}
-                alt={planSection.image.alt}
-                className="bgs-plan-img"
-              />
-            </motion.div>
-
-            <motion.div
-              className="bgs-plan-right"
-              variants={fadeUp}
-              initial="hidden"
-              whileInView="show"
-              viewport={{ once: true, amount: 0.2 }}
-            >
-              <div className="bgs-subtitle">
-                <span>{planSection.subtitle}</span>
-              </div>
-
-              <h2 className="h2">{planSection.title}</h2>
-
-              <p className="p">{planSection.description}</p>
-
-              <ul className="bgs-plan-bullets">
-                {planSection.bullets.map((item, idx) => (
-                  <li key={idx}>
-                    <FaCircleCheck aria-hidden="true" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <Link to={planSection.button.href} className="btn btn-primary hero-cta">
-                {planSection.button.label}
-              </Link>
             </motion.div>
           </div>
         </div>
@@ -429,6 +331,104 @@ export default function BoostBusinessRoas() {
 
                 {msg ? <p className="bgs-form-msg">{msg}</p> : null}
               </Form>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bgs-services mt">
+        <img
+          src="/sprak-service.gif"
+          alt=""
+          className="bgs-spark-decor"
+          aria-hidden="true"
+        />
+
+        <div className="bgs-container">
+          <motion.div
+            className="bgs-section-head"
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, amount: 0.2 }}
+          >
+            <div className="bgs-subtitle">
+              <span>{servicesSection.subtitle}</span>
+            </div>
+            <h2 className="h2">{servicesSection.title}</h2>
+            <p className="p">{servicesSection.description}</p>
+          </motion.div>
+
+          <div className="bgs-cards-grid">
+            {servicesSection.cards.map((card, idx) => (
+              <motion.div
+                className="bgs-service-card"
+                key={idx}
+                initial={{ opacity: 0, y: prefersReduced ? 0 : 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.45, delay: prefersReduced ? 0 : idx * 0.06 }}
+                viewport={{ once: true, amount: 0.15 }}
+              >
+                <div className="bgs-card-icon">{ICON_MAP[card.icon] || <FaCode />}</div>
+                <h3 className="bgs-card-title">{card.title}</h3>
+                <p className="bgs-card-desc">{card.description}</p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bgs-plan mt">
+        <img
+          src="/boost-business-roas/star-spark.png"
+          alt=""
+          className="bgs-bulb-decor"
+          aria-hidden="true"
+        />
+
+        <div className="bgs-container">
+          <div className="bgs-plan-grid">
+            <motion.div
+              className="bgs-plan-left"
+              variants={fadeUp}
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, amount: 0.2 }}
+            >
+              <img
+                src={planSection.image.src}
+                alt={planSection.image.alt}
+                className="bgs-plan-img"
+              />
+            </motion.div>
+
+            <motion.div
+              className="bgs-plan-right"
+              variants={fadeUp}
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, amount: 0.2 }}
+            >
+              <div className="bgs-subtitle">
+                <span>{planSection.subtitle}</span>
+              </div>
+
+              <h2 className="h2">{planSection.title}</h2>
+
+              <p className="p">{planSection.description}</p>
+
+              <ul className="bgs-plan-bullets">
+                {planSection.bullets.map((item, idx) => (
+                  <li key={idx}>
+                    <FaCircleCheck aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <Link to={planSection.button.href} className="btn btn-primary hero-cta">
+                {planSection.button.label}
+              </Link>
             </motion.div>
           </div>
         </div>
