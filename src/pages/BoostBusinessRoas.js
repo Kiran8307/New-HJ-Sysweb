@@ -39,6 +39,7 @@ export default function BoostBusinessRoas() {
     planSection,
     processSection,
     contactSection,
+    testimonialsSection,
     faqSection,
   } = pageData;
 
@@ -47,6 +48,7 @@ export default function BoostBusinessRoas() {
   const [loading, setLoading] = useState(false);
   const [msg, setMsg] = useState("");
   const [openFaq, setOpenFaq] = useState(0);
+  const [expandedReview, setExpandedReview] = useState(null);
   const navigate = useNavigate();
 
   const fadeUp = {
@@ -443,6 +445,69 @@ export default function BoostBusinessRoas() {
                 {msg ? <p className="bgs-form-msg">{msg}</p> : null}
               </Form>
             </motion.div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bgs-testimonials mt">
+        <div className="bgs-container">
+          <motion.div
+            className="bgs-section-head"
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, amount: 0.2 }}
+          >
+            <div className="bgs-subtitle">
+              <span>{testimonialsSection.subtitle}</span>
+            </div>
+            <h2 className="h2">{testimonialsSection.title}</h2>
+            <p className="p">{testimonialsSection.description}</p>
+          </motion.div>
+
+          <div className="bgs-marquee-viewport">
+            <div className="bgs-marquee-track">
+              {[...testimonialsSection.items, ...testimonialsSection.items].map((item, idx) => {
+                const isExpanded = expandedReview === idx;
+                const isLong = item.quote.length > 150;
+                return (
+                  <div className="bgs-t-card" key={idx}>
+                    <div>
+                      <div className="bgs-t-top">
+                        <div className="bgs-t-stars" aria-label={`${item.stars} out of 5 stars`}>
+                          {"★".repeat(item.stars)}
+                        </div>
+                        {item.badge ? <span className="bgs-t-badge">{item.badge}</span> : null}
+                      </div>
+                      <p className={`bgs-t-quote ${isExpanded ? "is-expanded" : ""}`}>
+                        “{item.quote}”
+                      </p>
+                      {isLong ? (
+                        <button
+                          type="button"
+                          className="bgs-t-readmore"
+                          onClick={() => setExpandedReview(isExpanded ? null : idx)}
+                        >
+                          {isExpanded ? "Read less" : "Read more"}
+                        </button>
+                      ) : null}
+                    </div>
+
+                    <div className="bgs-t-author">
+                      <img
+                        src={item.avatar}
+                        alt={item.name}
+                        className="bgs-t-avatar"
+                      />
+                      <div>
+                        <div className="bgs-t-name">{item.name}</div>
+                        <div className="bgs-t-role">{item.role}</div>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </div>
       </section>

@@ -701,9 +701,186 @@
   .bgs-plan,
   .bgs-process,
   .bgs-contact,
+  .bgs-testimonials,
   .bgs-faq-section {
     padding-top: 20px;
     padding-bottom: 20px;
+  }
+}
+
+/* 7th Section: Infinite Scrolling Testimonials */
+.bgs-testimonials {
+  position: relative;
+  padding: clamp(30px, 3.8vw, 52px) 20px;
+  overflow: hidden;
+}
+
+.bgs-marquee-viewport {
+  width: 100%;
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent 0%, #000 6%, #000 94%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 6%, #000 94%, transparent 100%);
+}
+
+.bgs-marquee-track {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  width: max-content;
+  animation: bgsMarqueeScroll 34s linear infinite;
+  will-change: transform;
+}
+
+.bgs-marquee-viewport:hover .bgs-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes bgsMarqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.bgs-t-card {
+  flex: 0 0 calc((min(1240px, 86vw) - 40px) / 3);
+  width: clamp(290px, 27vw, 390px);
+  min-height: 310px;
+  background: rgba(252, 199, 63, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  box-shadow: 0 2px 24px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.bgs-t-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.bgs-t-stars {
+  color: var(--color-primary, #fcc10f);
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+
+.bgs-t-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(252, 193, 15, 0.14);
+  border: 1px solid rgba(252, 193, 15, 0.35);
+  color: var(--color-primary, #fcc10f);
+  font-family: var(--ff-display, "Space Grotesk", sans-serif);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.bgs-t-quote {
+  font-family: var(--ff-body, "DM Sans", sans-serif);
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.bgs-t-quote.is-expanded {
+  display: block;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+}
+
+.bgs-t-readmore {
+  margin-top: 8px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--color-primary, #fcc10f);
+  font-family: var(--ff-display, "Space Grotesk", sans-serif);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.bgs-t-readmore:hover {
+  text-decoration: underline;
+}
+
+.bgs-t-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.bgs-t-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid rgba(252, 193, 15, 0.45);
+  flex-shrink: 0;
+}
+
+.bgs-t-name {
+  font-family: var(--ff-display, "Space Grotesk", sans-serif);
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.bgs-t-role {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.65);
+  margin-top: 2px;
+}
+
+@media (max-width: 1024px) {
+  .bgs-t-card {
+    flex: 0 0 calc((86vw - 20px) / 2);
+    width: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .bgs-marquee-viewport {
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+
+  .bgs-t-card {
+    flex: 0 0 82vw;
+    width: 82vw;
+    min-height: 290px;
+    padding: 20px;
+  }
+
+  .bgs-marquee-track {
+    animation-duration: 28s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bgs-marquee-track {
+    animation: none;
   }
 }
 

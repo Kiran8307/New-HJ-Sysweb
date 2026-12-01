@@ -8,8 +8,13 @@
   "breadcrumb": {
     "title": "Boost Business ROAS",
     "crumbs": [
-      { "label": "Home", "href": "/" },
-      { "label": "Boost Business ROAS" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Boost Business ROAS"
+      }
     ],
     "bgImage": "/Breadcrum/two-owl.png"
   },
@@ -166,6 +171,61 @@
       {
         "question": "What happens after I submit the form?",
         "answer": "Once the production form is connected, the team will review the inquiry and follow up to discuss project fit and next steps. Response times should be communicated only after the team confirms its service-level commitment."
+      }
+    ]
+  },
+  "testimonialsSection": {
+    "subtitle": "CLIENT TESTIMONIALS",
+    "title": "Trusted by Growing Businesses",
+    "description": "See what business owners and founders say about working with HJ Sysweb on websites, SEO, and paid ads.",
+    "items": [
+      {
+        "name": "Krupen T.",
+        "role": "PatelLED · USA",
+        "avatar": "/boost-business-roas/patel_led.png",
+        "stars": 5,
+        "badge": "+52% Purchases",
+        "quote": "Running an LED lighting business in the USA means serving customers with very different requirements, from homeowners purchasing a few lights to contractors placing larger orders. We wanted our website and advertising to make that buying process easier. We brought our website development and digital marketing work to HJ Sysweb so everything could move in the same direction. The team helped improve how our products were presented and refined our Google Ads campaigns to connect shoppers with suitable lighting categories. During reviews, we discussed purchases and sales revenue alongside campaign performance. Over nine months, completed purchases from Google Ads increased by an illustrative 52%, and return on ad spend improved by 30%. What we value most is the ongoing involvement. When a product page needs attention or a promotion is approaching, the team already understands our store. That continuity has helped us manage our online business with greater confidence."
+      },
+      {
+        "name": "Nirali",
+        "role": "Founder, Navya by Nirali",
+        "avatar": "/boost-business-roas/Navya_by_nirali.png",
+        "stars": 5,
+        "badge": "+178% Leads",
+        "quote": "I’m Nirali, founder of Navya by Nirali. We specialise in designing customised outfits for women who love unique fashion. Before working with HJ Sysweb, we struggled to grow online. We had beautiful designs but weren’t reaching the right audience. We needed a team that understood fashion branding. HJ Sysweb transformed our social media presence, website and overall brand positioning. They also supported us during events like Times Fashion Week, handling late nights and last-minute requirements smoothly. Within a few months, we started seeing real results, with better engagement and consistent sales. Thank you, HJ Sysweb, for supporting us at every step and helping us grow."
+      },
+      {
+        "name": "Dr. Prem Shah",
+        "role": "Gastroheal Hospital, Anand",
+        "avatar": "/boost-business-roas/Dr._Prem_ Shah.png",
+        "stars": 5,
+        "badge": "Website & Digital",
+        "quote": "I have been working with HJ Sysweb for around one and a half years for Gastroheal Hospital. During this time, they have handled our website development and most of our digital work. Having one team familiar with our hospital and services has made coordination much easier. As a doctor, my primary responsibility is patient care, so I value having a team I can depend on for our online presence. Healthcare communication requires care, and it is important that the information we share is clear and presented professionally. Over the course of our association, HJ Sysweb has become familiar with our requirements and the way we want to represent Gastroheal Hospital. I am happy with their work and appreciate their continued support. It has been a positive experience having them look after the digital side while I focus on my practice."
+      },
+      {
+        "name": "Ketul Patel",
+        "role": "InVisual Interior Designer",
+        "avatar": "/boost-business-roas/invisul.png",
+        "stars": 5,
+        "badge": "-30% Cost/Client",
+        "quote": "We were paying for clicks, but too many enquiries were unrelated to our services. HJ Sysweb refined our targeting and made the landing page clearer. Our team started tracking which enquiries became paying clients. Within six months, our cost per acquired client fell by 30%, making our advertising budget easier to justify."
+      },
+      {
+        "name": "Jigar Parekh",
+        "role": "Advocate",
+        "avatar": "/boost-business-roas/JP.png",
+        "stars": 5,
+        "badge": "+35% Consultations",
+        "quote": "Our office received frequent messages, yet many conversations never reached a consultation. HJ Sysweb reviewed the campaign messaging and enquiry process across Google Ads and Meta Ads. Within four months, booked consultations increased by 35%. Their regular discussions with our team helped us understand what prospective clients needed before scheduling an appointment."
+      },
+      {
+        "name": "Dhruval Patel",
+        "role": "Santram Accounting",
+        "avatar": "/boost-business-roas/santram.png",
+        "stars": 5,
+        "badge": "+110% Revenue",
+        "quote": "We were running Google Ads without knowing which enquiries became paying clients. HJ Sysweb helped us connect campaign enquiries with signed engagements and collected fees. Revenue attributed to Google Ads grew by 110% in 2025 compared with 2024. Having that visibility made it easier to decide where to invest."
       }
     ]
   }
