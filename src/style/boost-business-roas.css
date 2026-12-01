@@ -185,6 +185,13 @@
   border: 1px solid rgba(252, 193, 15, 0.55);
 }
 
+.bgs-hero-left .btn-primary::before,
+.bgs-plan-right .btn-primary::before {
+  width: 50px;
+  height: 50px;
+  left: 0;
+}
+
 .bgs-hero-left .btn-primary:hover,
 .bgs-plan-right .btn-primary:hover {
   border-color: var(--color-primary, #fcc10f);
