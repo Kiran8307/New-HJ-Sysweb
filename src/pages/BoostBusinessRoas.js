@@ -222,8 +222,6 @@ export default function BoostBusinessRoas() {
                   <a href={`mailto:${contactSection.email}`}>{contactSection.email}</a>
                 </div>
               </div>
-
-              <p className="bgs-contact-disclaimer">{contactSection.disclaimer}</p>
             </motion.div>
 
             <motion.div
@@ -254,9 +252,9 @@ export default function BoostBusinessRoas() {
 
                   <Form.Item
                     name="email"
-                    label="Business email *"
+                    label="Email Address *"
                     rules={[
-                      { required: true, message: "Please enter your business email" },
+                      { required: true, message: "Please enter your email address" },
                       { type: "email", message: "Enter a valid email" },
                     ]}
                   >
@@ -270,7 +268,7 @@ export default function BoostBusinessRoas() {
                     label="Phone number *"
                     rules={[{ required: true, message: "Please enter your phone number" }]}
                   >
-                    <Input placeholder="Phone number" />
+                    <Input placeholder="+91 XXXXX XXXXX" />
                   </Form.Item>
 
                   <Form.Item name="website" label="Website (optional)">
@@ -291,9 +289,9 @@ export default function BoostBusinessRoas() {
                 </Form.Item>
 
                 <div className="bgs-form-row-2">
-                  <Form.Item name="budget" label="Project budget (optional)">
+                  <Form.Item name="budget" label="Estimated Budget">
                     <Select
-                      placeholder="Select approximate project budget"
+                      placeholder="Select estimated budget"
                       popupClassName="bgs-select-dropdown"
                       options={contactSection.budgets.map((b) => ({ value: b, label: b }))}
                     />
@@ -310,7 +308,7 @@ export default function BoostBusinessRoas() {
 
                 <Form.Item
                   name="message"
-                  label="What would you like to achieve? *"
+                  label="Tell Us About Your Business Goals *"
                   rules={[{ required: true, message: "Please share your goal" }]}
                 >
                   <TextArea
@@ -319,8 +317,6 @@ export default function BoostBusinessRoas() {
                   />
                 </Form.Item>
 
-                <p className="bgs-form-consent">{contactSection.consentNote}</p>
-
                 <button
                   type="submit"
                   className="btn bgs-btn-solid hero-cta bgs-form-submit"
@@ -328,6 +324,8 @@ export default function BoostBusinessRoas() {
                 >
                   {loading ? "Submitting..." : contactSection.submitLabel}
                 </button>
+
+                <p className="bgs-form-consent">{contactSection.consentNote}</p>
 
                 {msg ? <p className="bgs-form-msg">{msg}</p> : null}
               </Form>

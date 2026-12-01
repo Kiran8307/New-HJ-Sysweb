@@ -572,7 +572,8 @@
 .bgs-form-consent {
   font-size: 12px;
   color: rgba(255, 255, 255, 0.62);
-  margin: 2px 0 16px;
+  margin: 12px 0 0;
+  text-align: center;
   line-height: 1.5;
 }
 

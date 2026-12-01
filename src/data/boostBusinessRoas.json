@@ -24,10 +24,10 @@
   },
   "heroSection": {
     "subtitle": "WEBSITE DEVELOPMENT · DIGITAL MARKETING · E-COMMERCE",
-    "title": "Build a Stronger Online Presence. Grow Your Business.",
-    "description": "From high-performing websites to SEO, Google Ads and e-commerce marketing, we help ambitious Indian businesses turn digital opportunities into real enquiries and sales.",
+    "title": "From Website Development to Revenue Growth - We Make Every Step Count.",
+    "description": "Your business needs more than just a website or marketing campaigns. At HJ Sysweb, we combine website development, SEO, Google Ads, and e-commerce marketing to help you attract potential customers, generate qualified enquiries, improve conversions, and create more opportunities for revenue growth.",
     "primaryBtn": {
-      "label": "Get a Free Consultation →",
+      "label": "Let's Grow Your Business",
       "href": "/contact-us"
     },
     "secondaryBtn": {
@@ -41,38 +41,38 @@
   },
   "servicesSection": {
     "subtitle": "OUR SERVICES",
-    "title": "Everything your business needs to build, reach and convert.",
-    "description": "Choose a focused service or bring your website and marketing priorities together under one plan.",
+    "title": "Digital Solutions Built to Drive Real Business Growth.",
+    "description": "From building a high-converting website to attracting the right customers and improving marketing ROI, we bring together the solutions your business needs to generate more opportunities and grow revenue.",
     "cards": [
       {
         "icon": "code",
         "title": "Website Development",
-        "description": "Professional business websites built for usability, speed and conversions."
+        "description": "Turn your website into a customer acquisition channel with a fast, professional experience designed to build trust and generate qualified enquiries."
       },
       {
         "icon": "layers",
         "title": "WordPress Development",
-        "description": "Custom WordPress websites, redesigns and maintenance for evolving businesses."
+        "description": "Build a scalable WordPress website that showcases your business, attracts potential customers, and turns visitor interest into business opportunities."
       },
       {
         "icon": "shopping",
         "title": "Shopify Development",
-        "description": "Shopify storefront setup, redesign, migrations and ongoing improvements."
+        "description": "Create a seamless online shopping experience that helps reduce purchase friction, improve conversions, and increase online sales opportunities."
       },
       {
         "icon": "trending",
         "title": "Google Ads Management",
-        "description": "Search and shopping campaigns supported by conversion tracking and optimization."
+        "description": "Reach customers actively searching for your products or services while optimizing ad spend for qualified leads, conversions, and better ROAS."
       },
       {
         "icon": "search",
         "title": "SEO Services",
-        "description": "Technical, on-page and content SEO to improve visibility in relevant searches."
+        "description": "Get discovered by potential customers searching for your solutions and build a sustainable source of organic enquiries and sales opportunities."
       },
       {
         "icon": "bullseye",
         "title": "E-commerce & Digital Marketing",
-        "description": "Coordinated marketing plans to reach customers and grow online sales."
+        "description": "Connect customer acquisition, conversion optimization, and marketing strategies to improve sales performance and support long-term revenue growth."
       }
     ]
   },
@@ -82,53 +82,52 @@
       "alt": "A practical plan for your next stage of growth"
     },
     "subtitle": "A PARTNER FOR GROWTH",
-    "title": "A practical plan for your next stage of growth",
-    "description": "Need a new website, more quality leads or better online sales? Start with a conversation about what your business needs.",
+    "title": "Your Business Goals. Our Growth-Focused Approach.",
+    "description": "Every business wants more customers, stronger sales, and better returns on its investment. At HJ Sysweb, we focus on understanding your challenges and connecting the right digital solutions with measurable business outcomes.",
     "bullets": [
-      "One partner for website + marketing",
-      "Business-focused recommendations",
-      "Transparent deliverables and next steps"
+      "Attract More Customers, Not Just Website Visitors",
+      "Improve Conversions & Marketing ROI",
+      "Turn Digital Investments into Revenue Opportunities"
     ],
     "button": {
-      "label": "Let's Discuss Your Project →",
+      "label": "Let’s Discuss Your Growth Goals →",
       "href": "/contact-us"
     }
   },
   "processSection": {
     "subtitle": "HOW WE WORK",
-    "title": "A clear process, from brief to execution.",
-    "description": "No complicated pitch. Start with the requirements and we'll discuss the best way forward.",
+    "title": "Your Business Goals. A Clear Path to Growth.",
+    "description": "We don’t believe in one-size-fits-all solutions. We understand your business challenges, identify opportunities, and create a practical strategy focused on measurable business outcomes.",
     "steps": [
       {
         "number": "01",
-        "title": "Tell us your business goals",
-        "description": "We learn about your business, audience and the challenges you want to solve."
+        "title": "Understand Your Business & Challenges",
+        "description": "We analyze your business goals, target customers, and current digital performance to identify what’s limiting your growth."
       },
       {
         "number": "02",
-        "title": "Get a tailored plan and scope",
-        "description": "We explain our recommended work, deliverables and next steps."
+        "title": "Build a Results-Focused Strategy",
+        "description": "We recommend the right website and marketing solutions to improve customer acquisition, conversions, and marketing efficiency."
       },
       {
         "number": "03",
-        "title": "Launch, measure and improve",
-        "description": "We execute agreed priorities and review meaningful business outcomes."
+        "title": "Execute, Measure & Optimize",
+        "description": "We implement the agreed strategy, monitor meaningful performance metrics, and continuously improve based on business results."
       }
     ]
   },
   "contactSection": {
-    "subtitle": "START A CONVERSATION",
-    "title": "Ready to discuss what comes next for your business?",
-    "description": "Websites, marketing and e-commerce growth — planned around your business goals. Share a few details and the team can review your requirements.",
+    "subtitle": "LET’S TALK BUSINESS GROWTH",
+    "title": "Your Next Stage of Business Growth Starts With a Conversation.",
+    "description": "Looking to generate more qualified enquiries, improve online sales, or get better returns from your marketing investment? Tell us about your business goals and challenges. Our team will help you explore the right website development and digital marketing solutions to move your business forward.",
     "phoneLabel": "Call Our Team:",
     "phone": "+91 90235 01339",
     "emailLabel": "Email:",
     "email": "marketing@hjsysweb.com",
-    "disclaimer": "No promises of guaranteed ranking, leads or revenue. The right strategy depends on your goals and market.",
-    "formTitle": "Tell us about your business",
-    "formSubtitle": "Share your requirements and our team can discuss the right next steps.",
-    "submitLabel": "Get a Free Consultation →",
-    "consentNote": "By submitting, you agree that HJ Sysweb may contact you about your inquiry.",
+    "formTitle": "Let’s Talk About Your Business Goals",
+    "formSubtitle": "Share a few details about your business and what you're looking to achieve. Our team will review your requirements and get in touch to discuss the next steps.",
+    "submitLabel": "Let's Discuss My Business Growth",
+    "consentNote": "Your information will only be used to respond to your enquiry, in accordance with our Privacy Policy.",
     "services": [
       "Website Development",
       "WordPress Development",
@@ -153,24 +152,32 @@
     ]
   },
   "faqSection": {
-    "subtitle": "FREQUENT QUESTIONS",
-    "title": "Questions before getting started?",
+    "subtitle": "FREQUENTLY ASKED QUESTIONS",
+    "title": "Have Questions About Growing Your Business Online?",
     "items": [
       {
-        "question": "Can you help with both website development and marketing?",
-        "answer": "Yes. We can discuss website development, SEO, Google Ads and e-commerce marketing together or separately, depending on your requirements."
+        "question": "How can HJ Sysweb help my business generate more leads and sales?",
+        "answer": "We start by understanding your business goals, target customers, and current challenges. Based on your requirements, we recommend website development, SEO, Google Ads, or e-commerce marketing solutions designed to attract potential customers, improve conversions, and create more sales opportunities."
       },
       {
-        "question": "Do you work with existing business websites?",
-        "answer": "Yes. Share your current website and the areas you would like to improve, whether that is design, performance, search visibility or advertising."
+        "question": "Do I need a new website, or can you improve my existing one?",
+        "answer": "You don’t always need a new website. We can review your existing website to identify opportunities to improve user experience, speed, navigation, and enquiry or purchase journeys. If your current website meets your business needs, we’ll focus on improvements rather than recommending an unnecessary rebuild."
       },
       {
-        "question": "How do you determine project pricing?",
-        "answer": "Pricing depends on scope, complexity, required integrations and ongoing management needs. We discuss the requirements before presenting a proposal."
+        "question": "Can you help improve the return on my digital marketing investment?",
+        "answer": "Yes. We can review your current marketing activities, advertising performance, and conversion tracking to identify opportunities to use your budget more effectively. Our approach focuses on relevant enquiries, acquisition costs, and measurable business outcomes rather than clicks and impressions alone."
       },
       {
-        "question": "What happens after I submit the form?",
-        "answer": "Once the production form is connected, the team will review the inquiry and follow up to discuss project fit and next steps. Response times should be communicated only after the team confirms its service-level commitment."
+        "question": "How much should I invest in website development or digital marketing?",
+        "answer": "The investment depends on your business goals, required services, project complexity, and competition. Whether you’re planning a new website or ongoing marketing campaigns, we’ll discuss your requirements and recommend a suitable scope and budget before you make a decision."
+      },
+      {
+        "question": "How long does it take to start seeing results?",
+        "answer": "Timelines depend on the services involved. Website development follows an agreed project schedule, Google Ads can begin generating opportunities after campaigns launch, and SEO generally requires sustained work over several months. We’ll discuss realistic timelines and performance indicators based on your business requirements."
+      },
+      {
+        "question": "What happens after I submit the consultation form?",
+        "answer": "Our team will review your enquiry and contact you to understand your business goals, challenges, and requirements. We’ll then discuss suitable solutions, the proposed scope of work, and the next steps. There is no obligation to proceed after the initial consultation."
       }
     ]
   },
