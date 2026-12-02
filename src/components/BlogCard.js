@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import "./style/blog.css";
 
 export default function BlogCard({ post }) {
   const href = `/blogs/${post.slug}`;

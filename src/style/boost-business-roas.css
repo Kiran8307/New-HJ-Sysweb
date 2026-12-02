@@ -724,6 +724,7 @@
   font-size: 15px;
   line-height: 1.65;
   color: rgba(255, 255, 255, 0.82);
+  text-align: justify;
 }
 
 @media (max-width: 768px) {
@@ -794,33 +795,11 @@
   box-shadow: 0 2px 24px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.04);
 }
 
-.bgs-t-top {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 10px;
-}
-
 .bgs-t-stars {
   color: var(--color-primary, #fcc10f);
   font-size: 15px;
   letter-spacing: 2px;
-}
-
-.bgs-t-badge {
-  display: inline-flex;
-  align-items: center;
-  padding: 3px 10px;
-  border-radius: 999px;
-  background: rgba(252, 193, 15, 0.14);
-  border: 1px solid rgba(252, 193, 15, 0.35);
-  color: var(--color-primary, #fcc10f);
-  font-family: var(--ff-display, "Space Grotesk", sans-serif);
-  font-size: 12px;
-  font-weight: 600;
-  white-space: nowrap;
+  margin-bottom: 10px;
 }
 
 .bgs-t-quote {

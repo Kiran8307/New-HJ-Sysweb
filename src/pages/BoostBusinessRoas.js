@@ -92,6 +92,15 @@ export default function BoostBusinessRoas() {
     }
   };
 
+  const scrollToSection = (e, href) => {
+    if (!href || !href.startsWith("#")) return;
+    e.preventDefault();
+    const target = document.getElementById(href.slice(1));
+    if (target) {
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  };
+
   return (
     <>
       <Seo
@@ -128,9 +137,13 @@ export default function BoostBusinessRoas() {
               <p className="p">{heroSection.description}</p>
 
               <div className="bgs-btn-row">
-                <Link to={heroSection.primaryBtn.href} className="btn bgs-btn-solid hero-cta">
+                <a
+                  href={heroSection.primaryBtn.href}
+                  onClick={(e) => scrollToSection(e, heroSection.primaryBtn.href)}
+                  className="btn bgs-btn-solid hero-cta"
+                >
                   {heroSection.primaryBtn.label}
-                </Link>
+                </a>
                 <Link to={heroSection.secondaryBtn.href} className="btn btn-primary hero-cta">
                   {heroSection.secondaryBtn.label}
                 </Link>
@@ -194,7 +207,7 @@ export default function BoostBusinessRoas() {
         </div>
       </section>
 
-      <section className="bgs-contact mt">
+      <section id="bgs-contact-form" className="bgs-contact mt">
         <div className="bgs-container">
           <div className="bgs-contact-grid">
             <motion.div
@@ -271,7 +284,7 @@ export default function BoostBusinessRoas() {
                       },
                     ]}
                   >
-                    <Input placeholder="XXXXX XXXXX" maxLength={10} inputMode="numeric" />
+                    <Input placeholder="+91 XXXXX XXXXX" maxLength={10} inputMode="numeric" />
                   </Form.Item>
 
                   <Form.Item name="website" label="Website (optional)">
@@ -459,11 +472,8 @@ export default function BoostBusinessRoas() {
                 return (
                   <div className="bgs-t-card" key={idx}>
                     <div>
-                      <div className="bgs-t-top">
-                        <div className="bgs-t-stars" aria-label={`${item.stars} out of 5 stars`}>
-                          {"★".repeat(item.stars)}
-                        </div>
-                        {item.badge ? <span className="bgs-t-badge">{item.badge}</span> : null}
+                      <div className="bgs-t-stars" aria-label={`${item.stars} out of 5 stars`}>
+                        {"★".repeat(item.stars)}
                       </div>
                       <p className={`bgs-t-quote ${isExpanded ? "is-expanded" : ""}`}>
                         “{item.quote}”
